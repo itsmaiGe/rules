@@ -1,0 +1,6 @@
+AND,((SRC-IP-CIDR,192.168.100.137/32),(DOMAIN-SUFFIX,www.googleapis.com))
+AND,((SRC-IP-CIDR,192.168.100.137/32),(DOMAIN-SUFFIX,drivefrontend-pa.googleapis.com))
+AND,((SRC-IP-CIDR,192.168.100.137/32),(DOMAIN-SUFFIX,drive.google.com))
+AND,((SRC-IP-CIDR,192.168.100.137/32),(DOMAIN-SUFFIX,docs.google.com))
+AND,((SRC-IP-CIDR,192.168.100.137/32),(DOMAIN-SUFFIX,usercontent.google.com))
+AND,((SRC-IP-CIDR,192.168.100.137/32),(DOMAIN-SUFFIX,googleusercontent.com))
